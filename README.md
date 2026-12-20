@@ -34,7 +34,7 @@
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bhanu-2003-SE&layout=compact&theme=tokyonight&langs_count=8" alt="Bhanuka's Top Languages" height="195px" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=bhanu-2003SE&layout=compact&theme=tokyonight&langs_count=8" alt="Bhanuka's Top Languages" height="195px" />
 </p>
 
 <p align="center">
